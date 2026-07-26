@@ -1,35 +1,110 @@
-﻿# PRISM Venture Studio
+# PRISM 投资操作系统 — 公开技术文档
 
-**A Lean Framework for Policy-Driven, SaaS-Enabled Vertical Venture Building**
+> **PRISM：Policy-driven Research & Intelligent Systematic Methodology**
+> 政策锚定 · 产业链定位 · 多维量化评分 · 智能决策辅助
 
 ---
 
-## Quick Start
+## 📜 知识产权声明
 
-1. Read the [full methodology](./PRISM_Venture_Studio_Methodology.md)
-2. Check if your venture idea passes the [PRISM filter](#the-prism-filter)
-3. Use the [4-step pipeline](#the-pipeline) to go from idea to exit
+本项目（PRISM投资操作系统）及其中所有文档、图表、代码均受以下法律保护：
 
-## The PRISM Filter
+| 保护类型 | 登记/申请编号 | 权利人 |
+|----------|--------------|--------|
+| **软件著作权** | C01-PRISM投资操作系统V5.3 | 谱睿科技 |
+| **软件著作权** | C02-PRISM投资系统技术方案V2.1 | 谱睿科技 |
+| **软件著作权** | C03-PRISM产业赛道数据库V3.1.1 | 谱睿科技 |
+| **软件著作权** | C04-PRISM企业智能层EIL系统V1.0 | 谱睿科技 |
+| **软件著作权** | C07-PRISM数据采集引擎系统V4.1 | 谱睿科技 |
+| **发明专利** | 19件专利交底书（含P0/P1/P2三级） | 谱睿科技 |
+| **商业秘密** | TS01-TS05（算法参数/评分体系/数据映射） | 谱睿科技 |
 
-| Letter | Check | Pass if... |
-|--------|-------|------------|
-| **P** | Policy | A government policy creates mandatory demand |
-| **R** | Resource | Launch cost < $50K, no heavy assets |
-| **I** | Industry | A domain expert with 5+ years can operate it |
-| **S** | SaaS | A thin vertical SaaS can replace the core manual workflow |
-| **M** | M&A | At least 3 potential acquirers exist |
+> ⚠️ **重要提示**：本仓库仅包含**公开脱敏版本**的方法论文档和技术概述。核心算法参数、评分权重体系、数据采集引擎完整方案、产业赛道数据库全量数据等均属于**商业秘密**，未纳入本仓库。完整技术方案与商业授权请联系权利人。
 
-## The Pipeline
+---
 
-`Discover → Build → Launch → Exit → Repeat`
+## 📄 开源协议
 
-## Who This Is For
+本仓库中的**源代码**采用 [GNU Affero General Public License v3.0 (AGPL-3.0)](./LICENSE) 授权。
 
-- Strategists who can identify policy-driven blue oceans
-- Tech studios that can build vertical SaaS MVPs in weeks
-- Domain experts who want to become founders with reduced risk
+本仓库中的**文档**（包括但不限于方法论文档、架构设计文档、品牌手册等）采用 [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/) 授权。
 
-## License
+**简要说明**：
+- ✅ 可自由阅读、学习、引用（需署名）
+- ✅ 源代码可在AGPL v3协议下使用、修改、分发
+- ❌ **禁止**将文档用于商业目的
+- ❌ **禁止**分发文档的修改版本
+- 💼 **商业授权**：如需将PRISM系统或其组件用于商业目的，请通过以下方式联系获取商业许可
 
-MIT
+---
+
+## 🏗️ 系统架构概览
+
+PRISM投资操作系统是一套基于**第一性原理**构建的智能投资决策辅助系统，核心架构分为四层：
+
+```
+┌──────────────────────────────────────────────────┐
+│              决策层 · Decision Layer              │
+│  投资决策建议 · 风险预警 · 组合优化 · 情景推演      │
+├──────────────────────────────────────────────────┤
+│              智能层 · Intelligence Layer          │
+│  段氏评分引擎 · 三锚估值引擎 · 景气度监测          │
+│  EHI企业健康指数 · 护城河量化评估                  │
+├──────────────────────────────────────────────────┤
+│              数据层 · Data Layer                  │
+│  产业赛道数据库 · 企业画像 · 政策知识图谱          │
+│  权威置信度评分 · 多源交叉验证                     │
+├──────────────────────────────────────────────────┤
+│              采集层 · Collection Layer            │
+│  多源数据采集 · 质量管控 · 合规审计 · 数据脱敏      │
+└──────────────────────────────────────────────────┘
+```
+
+> **注**：以上为概念性架构概览。完整架构设计、算法细节和参数体系属于受控技术资料。
+
+---
+
+## 📂 仓库目录结构
+
+```
+PRISM-Open/
+├── README.md                      ← 本文件
+├── LICENSE                        ← AGPL v3 开源协议
+├── docs/
+│   ├── methodology/               ← 方法论公开版
+│   │   └── PRISM_方法论公开版_V5.3.md
+│   ├── architecture/              ← 系统架构概述（概念级）
+│   │   └── PRISM_系统架构概览.md
+│   ├── brand/                     ← 品牌系统手册
+│   │   └── 谱睿_品牌系统手册_V3.0.md
+│   └── guides/                    ← 智能体搭建指南
+│       ├── PRISM_WordBuddy智能体搭建指南.md
+│       └── PRISM_Coze智能体搭建指南.md
+└── assets/
+    └── diagrams/                  ← 架构图等资源
+```
+
+---
+
+## 🔗 相关链接
+
+- 官方网站：（待上线）
+- 商业合作咨询：请联系权利人
+- 技术博客：（待上线）
+
+---
+
+## ⚖️ 法律效力声明
+
+1. 本仓库的每一次 Git Commit 均带有**不可篡改的时间戳**，可作为知识产权归属的辅助证明
+2. 所有文档的关键版本均已通过**国家版权局著作权登记**，登记证书具有法定证明效力
+3. 核心算法和商业秘密已通过**商业秘密登记**进行确权保护
+4. 对任何未经授权的商业使用、抄袭、篡改行为，权利人保留追究法律责任的权利
+5. 本仓库的公开不构成对任何专利权利、商业秘密权利的放弃或默示许可
+
+---
+
+<p align="center">
+  <b>谱睿科技 © 2026 · All Rights Reserved</b><br>
+  <sub>PRISM™ 是谱睿科技的注册商标（申请中）</sub>
+</p>
